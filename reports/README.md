@@ -2,6 +2,7 @@
 
 Newest runs are listed first. Open a run folder and start with `index.md`.
 
+- [2026-12-06T12-56-22Z](reports/8203438217_2026-12-06T12-56-22Z/index.md)
 - [2026-11-29T12-59-02Z](reports/8204042857_2026-11-29T12-59-02Z/index.md)
 - [2026-11-22T12-19-06Z](reports/8204650053_2026-11-22T12-19-06Z/index.md)
 - [2026-11-15T11-47-04Z](reports/8205256775_2026-11-15T11-47-04Z/index.md)
